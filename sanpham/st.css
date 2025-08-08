@@ -1,0 +1,15 @@
+#allsp {
+  text-align: center;
+  border: solid 2px black;
+  padding: 10px;
+}
+#allsp h1:first-child {
+  background-color: bisque;
+  border: solid 2px black;
+  max-width: 300px;
+  margin-left: 370px;
+  margin-right: 20px;
+}
+#allsp li {
+  list-style: none;
+}

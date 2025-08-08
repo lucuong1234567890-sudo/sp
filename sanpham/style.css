@@ -1,0 +1,80 @@
+body {
+  background-color: gray;
+}
+#header {
+  border: solid 2px black;
+  background-color: white;
+}
+#logo {
+  padding: 20px;
+  margin-left: 50px;
+}
+nav.coter {
+  display: flex;
+  justify-items: center;
+  justify-content: space-between;
+}
+#option {
+  display: flex;
+
+  list-style: none;
+}
+#option li a {
+  display: block;
+  padding: 20px 25px;
+  color: black;
+  text-decoration: none;
+}
+form {
+  display: flex;
+  align-items: center;
+}
+ul.product {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+ul.product li {
+  flex-basis: 25%;
+  padding-left: 15px;
+  padding-right: 15px;
+
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+ul.product li img {
+  text-decoration: none;
+}
+ul.product li img {
+  max-width: 100%;
+  height: auto;
+}
+ul.product li .product-infor a {
+  display: block;
+  text-decoration: none;
+  color: black;
+}
+ul.product li .product-infor a .product-cat {
+  font-size: 11px;
+}
+#mytype {
+  text-align: center;
+  padding: 40px;
+  background-color: rgb(241, 96, 23);
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.buybutton {
+  font-size: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  border: solid 2px black;
+  background-color: brown;
+  color: white;
+}
+.buybutton:hover {
+  background-color: white;
+  color: brown;
+}
